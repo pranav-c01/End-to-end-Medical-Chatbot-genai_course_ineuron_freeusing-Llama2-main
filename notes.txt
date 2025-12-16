@@ -1,0 +1,14 @@
+embedding model - BAAI/bge-small-en-v1.5    -> (Beijing Academy of Artificial Intelligence (BAAI).) , vector dim - 384
+llm model       - llama-3.1-8b-instant
+
+
+#imp questions for interview - 
+1. iterator, generator, differences betw them
+2. vector databases, diff betw chromadb, pinecone
+3. lazy loading , eager loading
+4. models used for integration, without hugging face, langchain
+5. agentic ai vs rag agents
+6. no sql vs vector db
+7. langchain
+8. decorator fns
+

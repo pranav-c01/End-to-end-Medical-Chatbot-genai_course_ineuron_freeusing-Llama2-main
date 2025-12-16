@@ -1,0 +1,12 @@
+python-dotenv
+langchain
+langchain-community
+langchain-pinecone
+langchain-groq
+pinecone-client>=3.0.0
+pypdf
+streamlit
+tiktoken
+sentence-transformers      # NEW: Required for HuggingFace embeddings
+langchain-text-splitters
+langchain-classic
